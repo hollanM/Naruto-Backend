@@ -25,6 +25,20 @@ app.get("/", (req, res) => {
 });
 require("./app/routes/tutorial.routes")(app);
 require("./app/routes/lesson.routes")(app);
+
+// Naruto routes
+require("./app/routes/character.routes")(app);
+require("./app/routes/clan.routes")(app);
+require("./app/routes/village.routes")(app);
+require("./app/routes/team.routes")(app);
+require("./app/routes/jutsu.routes")(app);
+require("./app/routes/chakraNature.routes")(app);
+require("./app/routes/mission.routes")(app);
+require("./app/routes/tailedBeast.routes")(app);
+require("./app/routes/jinchuriki.routes")(app);
+require("./app/routes/summon.routes")(app);
+require("./app/routes/akatsuki.routes")(app);
+require("./app/routes/akatsukiMember.routes")(app);
 // set port, listen for requests
 const PORT = process.env.PORT || 8080;
 

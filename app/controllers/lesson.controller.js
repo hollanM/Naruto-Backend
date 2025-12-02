@@ -32,14 +32,9 @@ exports.create = (req, res) => {
 };
 // Retrieve all Lessons from the database.
 exports.findAll = (req, res) => {
-  const lessonId = req.query.lessonId;
-  var condition = lessonId ? {
-    lessonId: {
-      [Op.like]: `%${lessonId}%`
-    }
-  } : null;
+   const tutorialId = req.params.tutorialId;
 
-  Lesson.findAll({ where: condition })
+  Lesson.findAll({ where: { tutorialId: tutorialId } })
     .then(data => {
       res.send(data);
     })
@@ -50,6 +45,24 @@ exports.findAll = (req, res) => {
       });
     });
 };
+//   const lessonId = req.query.lessonId;
+//   var condition = lessonId ? {
+//     lessonId: {
+//       [Op.like]: `%${lessonId}%`
+//     }
+//   } : null;
+
+//   Lesson.findAll({ where: condition })
+//     .then(data => {
+//       res.send(data);
+//     })
+//     .catch(err => {
+//       res.status(500).send({
+//         message:
+//           err.message || "Some error occurred while retrieving lessons."
+//       });
+//     });
+// };
 // Find a single Lesson with an id
 exports.findOne = (req, res) => {
   const id = req.params.id;

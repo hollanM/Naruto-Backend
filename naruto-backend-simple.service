@@ -1,11 +1,11 @@
 [Unit]
-Description=NodeJS Tutorial App Simple
+Description=NodeJS Naruto App Simple
 After=network.target
 
 [Service]
 Type=simple
 User=ubuntu
-WorkingDirectory=/home/ubuntu/nodeapps/tutorial-backend-simple/
+WorkingDirectory=/home/ubuntu/nodeapps/naruto-backend-simple/
 ExecStart=npm run start
 Restart=on-failure
 

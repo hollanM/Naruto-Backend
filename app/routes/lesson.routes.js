@@ -15,5 +15,5 @@ module.exports = app => {
   router.delete("/:tutorialId/lessons/:id", lessons.delete);
   // Delete all Lessons
   router.delete("/:tutorialId/lessons/:id", lessons.deleteAll);
-  app.use('/tutorial-simple/tutorials', router);
+  app.use('/naruto-simple/tutorials', router);
 };

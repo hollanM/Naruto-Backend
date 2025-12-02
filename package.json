@@ -1,11 +1,11 @@
 {
-  "name": "tutorial-backend",
+  "name": "naruto-backend",
   "version": "1.0.0",
-  "description": "Tutorial Node.js with Rest API",
+  "description": "Naruto Node.js with Rest API",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "bundle": "mkdir deploy && cp -r app server.js package.json package-lock.json tutorial-backend-simple.service .env deploy"
+    "bundle": "mkdir deploy && cp -r app server.js package.json package-lock.json naruto-backend-simple.service .env deploy"
   },
 
   "keywords": [
